@@ -30,12 +30,13 @@ The submission package is 100% prepared. However, the following personal author 
 
 | Action Item | Responsible Party | Required Author Action | Status |
 | :--- | :---: | :--- | :---: |
-| **Supply Contact Email** | Author | Replace `[AUTHOR INPUT REQUIRED: preferred contact email]` in `submission/cover_letter.md` and ScholarOne profile. | `AUTHOR INPUT REQUIRED` |
-| **Supply Country/Region** | Author | Select your country of residence in ScholarOne user profile. | `AUTHOR INPUT REQUIRED` |
-| **Confirm No Dual Submission** | Author | Affirm that the manuscript is not currently submitted to any other journal or conference. | `AUTHOR ACTION REQUIRED` |
-| **Confirm Declarations** | Author | Affirm: Funding ("No external funding received") and Conflicts of Interest ("No competing interests"). | `AUTHOR ACTION REQUIRED` |
-| **Inspect Generated PDF Proof** | Author | Log in to `https://mc.manuscriptcentral.com/comjnl`, upload `paper/main.pdf`, and review the generated proof. | `AUTHOR ACTION REQUIRED` |
-| **Final Submission Authorization** | Author | Personally click the "Submit" button on ScholarOne. (Agent is prohibited from submitting). | `AUTHOR ACTION REQUIRED` |
+| **Supply Contact Email** | Author | Provided: `rajveer28dec@gmail.com` (Updated in paper, cover letter, package). | `RESOLVED` |
+| **Supply ORCID iD** | Author | Provided: `0009-0004-7838-4064` (Updated in paper, cover letter, package). | `RESOLVED` |
+| **Supply Country/Region** | Author | Select your country of residence in ScholarOne user profile dropdown. | `AUTHOR ACTION IN PORTAL` |
+| **Confirm No Dual Submission** | Author | Affirm that the manuscript is not currently submitted to any other journal or conference. | `AUTHOR ACTION IN PORTAL` |
+| **Confirm Declarations** | Author | Affirm: Funding ("No external funding received") and Conflicts of Interest ("No competing interests"). | `AUTHOR ACTION IN PORTAL` |
+| **Inspect Generated PDF Proof** | Author | Log in to `https://mc.manuscriptcentral.com/comjnl`, upload `paper/main.pdf`, and review the generated proof. | `AUTHOR ACTION IN PORTAL` |
+| **Final Submission Authorization** | Author | Personally click the "Submit" button on ScholarOne. (Agent is prohibited from submitting). | `AUTHOR ACTION IN PORTAL` |
 
 ---
 

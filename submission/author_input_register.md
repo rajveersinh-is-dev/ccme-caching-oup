@@ -8,32 +8,14 @@
 
 ---
 
-## 1. Mandatory Information Before Submission
+## 1. Author Contact & Identification Status
 
-| ID | Exact Placeholder | Reason Required | Portal Location | What Happens If Unavailable | Can Agent Prepare Draft? |
-| :---: | :--- | :--- | :--- | :--- | :---: |
-| **INP-01** | `[AUTHOR INPUT REQUIRED: preferred contact email]` | Portal requires verified corresponding email for editorial correspondence and ScholarOne login. | Step 4 (Authors) & Step 6 | Submission cannot proceed without valid email. | Yes, draft prepared with placeholder. |
-| **INP-02** | `[AUTHOR INPUT REQUIRED: country / region]` | ScholarOne demands geographic location of the corresponding author for billing/tax indexing (even for $0 route). | Step 4 (Authors) | Portal flags profile as incomplete. | Yes, draft prepared. |
-
----
-
-## 2. Personal Declarations and Confirmations
-
-| ID | Exact Placeholder | Reason Required | Status / Author Action | Can Agent Declare? |
+| ID | Item | Provided Value | Portal Location | Status |
 | :---: | :--- | :--- | :--- | :---: |
-| **DEC-01** | `[AUTHOR INPUT REQUIRED: confirm that the manuscript is not under consideration elsewhere]` | OUP and Committee on Publication Ethics (COPE) require personal confirmation of no dual submission. | Author must check box on ScholarOne Step 6. | **NO.** Author must personally affirm. |
-| **DEC-02** | `[AUTHOR INPUT REQUIRED: confirm funding declaration]` | OUP demands disclosure of any financial grants or industrial sponsors. | Author must confirm "No external funding received". | **NO.** Author must personally affirm. |
-| **DEC-03** | `[AUTHOR INPUT REQUIRED: confirm conflict-of-interest declaration]` | Disclosure of competing commercial, financial, or personal interests. | Author must confirm "No competing interests". | **NO.** Author must personally affirm. |
-| **DEC-04** | `[AUTHOR INPUT REQUIRED: confirm data availability statement]` | OUP Research Data Policy requires affirming data and code repository access. | Author must confirm data availability statement. | **NO.** Author must personally affirm. |
-
----
-
-## 3. Optional Information
-
-| ID | Exact Placeholder | Reason Required | Benefit If Provided | Can Be Skipped? |
-| :---: | :--- | :--- | :--- | :---: |
-| **OPT-01** | `[AUTHOR INPUT REQUIRED: ORCID iD, if applicable]` | Connects published article to author's permanent scholarly ORCID record. | Enhances citation indexing and academic visibility. | Yes, optional. |
-| **OPT-02** | `[AUTHOR INPUT REQUIRED: suggested reviewer email addresses]` | ScholarOne allows author to recommend 2--3 referees. | Expedites editorial review assignment. | Yes, optional. |
+| **INP-01** | Preferred Contact Email | `rajveer28dec@gmail.com` | Step 4 (Authors) & Step 6 | **RESOLVED** |
+| **INP-02** | Country / Region | Author's residence dropdown in ScholarOne | Step 4 (Authors) | Selected by Author in Portal |
+| **OPT-01** | ORCID iD | `https://orcid.org/0009-0004-7838-4064` (`0009-0004-7838-4064`) | Step 4 (Authors) | **RESOLVED** |
+| **OPT-02** | Suggested Reviewers | Suggested list provided in `portal_walkthrough.md` | Step 5 (Reviewers) | Optional for Author |
 
 ---
 

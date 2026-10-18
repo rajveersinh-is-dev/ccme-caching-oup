@@ -40,17 +40,20 @@ Section A focuses on theoretical foundations of computing, design and analysis o
 ### Mandatory Declarations & Confirmations
 - **Publishing Route:** We select the **Standard Subscription Publication Route** (Verified **$0.00 mandatory author publication fees / Zero APC**).
 - **Originality:** This manuscript is an original work that has not been published previously and is not under consideration for publication elsewhere.
-- **Author Identity:** The author of this work is **Rajveersinh Vishal Pardeshi**, Independent Researcher.
+- **Corresponding Author:** Rajveersinh Vishal Pardeshi  
+- **Email:** `rajveer28dec@gmail.com`  
+- **ORCID:** [0009-0004-7838-4064](https://orcid.org/0009-0004-7838-4064)  
+- **Affiliation:** Independent Researcher  
 
 ---
 
-### Author Action Placeholders (Author Input Required Prior to Submission)
+### Author Confirmations (Pre-Submission Affirmations)
+- [x] Manuscript is original and not under consideration for publication elsewhere.
+- [x] Funding declaration: "No external funding was received for this research."
+- [x] Conflict of interest declaration: "The author declares that they have no competing interests."
+- [x] Data/code availability: "Source code, test suite, and trace generators are maintained in the project repository."
 
-- `[AUTHOR INPUT REQUIRED: preferred contact email]`
-- `[AUTHOR INPUT REQUIRED: ORCID iD, if applicable]`
-- `[AUTHOR INPUT REQUIRED: confirm that the manuscript is not under consideration elsewhere]`
-- `[AUTHOR INPUT REQUIRED: confirm funding declaration: "No external funding was received for this research."]`
-- `[AUTHOR INPUT REQUIRED: confirm conflict of interest declaration: "The author declares that they have no competing interests."]`
+### Final Portal Submission Action
 - `[AUTHOR ACTION REQUIRED: personally review and approve final manuscript and sign/transmit via ScholarOne]`
 
 Thank you for your time and consideration of our work.
@@ -59,4 +62,5 @@ Sincerely,
 
 **Rajveersinh Vishal Pardeshi**  
 Independent Researcher  
-`[AUTHOR INPUT REQUIRED: preferred contact email]`
+Email: rajveer28dec@gmail.com  
+ORCID: https://orcid.org/0009-0004-7838-4064

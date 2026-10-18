@@ -58,10 +58,10 @@ The submission process on ScholarOne Manuscripts consists of 7 structured steps.
 | :---: | :--- | :---: | :--- | :--- |
 | 4.1 | **First Name** | Mandatory | Author's legal given name. | `Rajveersinh Vishal` |
 | 4.2 | **Last Name** | Mandatory | Author's legal family name. | `Pardeshi` |
-| 4.3 | **Email Address** | Mandatory | Author's active contact email. | `[AUTHOR INPUT REQUIRED: preferred contact email]` |
+| 4.3 | **Email Address** | Mandatory | Author's active contact email. | `rajveer28dec@gmail.com` |
 | 4.4 | **Institution / Affiliation** | Mandatory | Primary academic or organizational affiliation. | `Independent Researcher` |
-| 4.5 | **Country / Region** | Mandatory | Author's country of residence. | `[AUTHOR INPUT REQUIRED: country / region]` |
-| 4.6 | **ORCID iD** | Optional | Open Researcher and Contributor ID. | `[AUTHOR INPUT REQUIRED: ORCID iD, if applicable]` |
+| 4.5 | **Country / Region** | Mandatory | Author's country of residence. | Select your country (e.g., India) in ScholarOne dropdown. |
+| 4.6 | **ORCID iD** | Optional | Open Researcher and Contributor ID. | `0009-0004-7838-4064` (Linked via ORCID authorization) |
 | 4.7 | **Corresponding Author** | Mandatory | Designated corresponding author checkbox. | Check: `Yes` (Rajveersinh Vishal Pardeshi) |
 
 ---
