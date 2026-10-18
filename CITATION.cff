@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research or software in your work, please cite it as below."
+authors:
+  - family-names: Pardeshi
+    given-names: Rajveersinh Vishal
+    affiliation: Independent Researcher
+title: "Confidence-Calibrated Multi-Expert Online Caching: Dynamic Predictor Tracking, Tight Consistency-Robustness Frontiers, and Sub-Logarithmic Degradation"
+version: 1.0.0
+date-released: 2026-10-18
+repository-code: "https://github.com/rajveersinh-is-dev/ccme-caching-oup"
+keywords:
+  - "online caching"
+  - "competitive analysis"
+  - "learning-augmented algorithms"
+  - "multi-expert tracking"
+  - "confidence calibration"
+  - "pareto optimality"
+license: MIT
