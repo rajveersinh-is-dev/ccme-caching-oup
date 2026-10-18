@@ -3,7 +3,7 @@
 **Author:** Rajveersinh Vishal Pardeshi  
 **Project:** Confidence-Calibrated Multi-Expert Online Caching (CC-ME Caching)  
 **Target Venue:** *The Computer Journal* (Oxford University Press / BCS, Section A)  
-**Submission Portal:** ScholarOne Manuscripts (`https://mc.manuscriptcentral.com/comjnl`)  
+**Submission Portal:** ScholarOne Manuscripts (`https://mc.manuscriptcentral.com/compj`)  
 **Date:** October 2026  
 
 ---
@@ -23,7 +23,7 @@
 
 | ID | Action Required | Responsible Party | Reason Agent Cannot Execute |
 | :---: | :--- | :---: | :--- |
-| **ACT-01** | Create / Log in to ScholarOne account at `mc.manuscriptcentral.com/comjnl`. | Author | Password, credentials, and two-factor authentication belong exclusively to the author. |
+| **ACT-01** | Create / Log in to ScholarOne account at `mc.manuscriptcentral.com/compj`. | Author | Password, credentials, and two-factor authentication belong exclusively to the author. |
 | **ACT-02** | Upload `paper/main.pdf` and verify generated PDF proof. | Author | Visual inspection of legal submission proof. |
 | **ACT-03** | Click the final "Submit" button on ScholarOne. | Author | Transmitting a paper is a legally binding scholarly submission that only the author can authorize. |
 

@@ -5,7 +5,7 @@ The Editorial Office
 *The Computer Journal*  
 Section A: Computer Science Theory, Methods and Tools  
 Oxford University Press / BCS, The Chartered Institute for IT  
-Online Submission via ScholarOne Manuscripts: `https://mc.manuscriptcentral.com/comjnl`  
+Online Submission via ScholarOne Manuscripts: `https://mc.manuscriptcentral.com/compj`  
 
 **Date:** October 2026  
 

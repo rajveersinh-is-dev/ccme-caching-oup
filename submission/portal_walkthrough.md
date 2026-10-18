@@ -1,7 +1,7 @@
 # Exhaustive Submission-Portal Walkthrough: ScholarOne Manuscripts
 
 **Target Journal:** *The Computer Journal* (Oxford University Press / BCS)  
-**Portal URL:** [https://mc.manuscriptcentral.com/comjnl](https://mc.manuscriptcentral.com/comjnl)  
+**Portal URL:** [https://mc.manuscriptcentral.com/compj](https://mc.manuscriptcentral.com/compj)  
 **Manuscript Title:** Confidence-Calibrated Multi-Expert Online Caching: Dynamic Predictor Tracking, Tight Consistency-Robustness Frontiers, and Sub-Logarithmic Degradation  
 **Author:** Rajveersinh Vishal Pardeshi  
 

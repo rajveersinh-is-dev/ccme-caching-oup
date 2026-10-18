@@ -3,7 +3,7 @@
 **Author:** Rajveersinh Vishal Pardeshi  
 **Project:** Confidence-Calibrated Multi-Expert Online Caching (CC-ME Caching)  
 **Target Venue:** *The Computer Journal* (Oxford University Press / BCS, Section A)  
-**Submission Portal:** ScholarOne Manuscripts (`https://mc.manuscriptcentral.com/comjnl`)  
+**Submission Portal:** ScholarOne Manuscripts (`https://mc.manuscriptcentral.com/compj`)  
 **Date:** October 2026  
 
 ---
@@ -35,7 +35,7 @@ The submission package is 100% prepared. However, the following personal author 
 | **Supply Country/Region** | Author | Select your country of residence in ScholarOne user profile dropdown. | `AUTHOR ACTION IN PORTAL` |
 | **Confirm No Dual Submission** | Author | Affirm that the manuscript is not currently submitted to any other journal or conference. | `AUTHOR ACTION IN PORTAL` |
 | **Confirm Declarations** | Author | Affirm: Funding ("No external funding received") and Conflicts of Interest ("No competing interests"). | `AUTHOR ACTION IN PORTAL` |
-| **Inspect Generated PDF Proof** | Author | Log in to `https://mc.manuscriptcentral.com/comjnl`, upload `paper/main.pdf`, and review the generated proof. | `AUTHOR ACTION IN PORTAL` |
+| **Inspect Generated PDF Proof** | Author | Log in to `https://mc.manuscriptcentral.com/compj`, upload `paper/main.pdf`, and review the generated proof. | `AUTHOR ACTION IN PORTAL` |
 | **Final Submission Authorization** | Author | Personally click the "Submit" button on ScholarOne. (Agent is prohibited from submitting). | `AUTHOR ACTION IN PORTAL` |
 
 ---

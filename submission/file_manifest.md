@@ -1,7 +1,7 @@
 # Submission File Manifest
 
 **Target Journal:** *The Computer Journal* (Oxford University Press / BCS, Section A)  
-**Submission Portal:** ScholarOne Manuscripts (`https://mc.manuscriptcentral.com/comjnl`)  
+**Submission Portal:** ScholarOne Manuscripts (`https://mc.manuscriptcentral.com/compj`)  
 **Author:** Rajveersinh Vishal Pardeshi  
 **Date:** October 2026  
 

@@ -14,7 +14,7 @@
 - **Target Article Type:** Original Research Paper (Regular Paper)
 - **Official Journal Website:** [https://academic.oup.com/comjnl](https://academic.oup.com/comjnl)
 - **Official Author Guidelines URL:** [https://academic.oup.com/comjnl/pages/General_Instructions](https://academic.oup.com/comjnl/pages/General_Instructions)
-- **Official Submission Portal:** [https://mc.manuscriptcentral.com/comjnl](https://mc.manuscriptcentral.com/comjnl) (ScholarOne Manuscripts)
+- **Official Submission Portal:** [https://mc.manuscriptcentral.com/compj](https://mc.manuscriptcentral.com/compj) (ScholarOne Manuscripts)
 
 ---
 
