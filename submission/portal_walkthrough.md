@@ -91,7 +91,7 @@ The submission process on ScholarOne Manuscripts consists of 7 structured steps.
 | 6.4 | **Conflict of Interest** | Mandatory | Enter: `The author declares that they have no competing financial or non-financial interests.` |
 | 6.5 | **Data Availability** | Mandatory | Enter: `All synthetic trace generators and empirical datasets are fully reproducible and available in the project repository.` |
 | 6.6 | **Manuscript Statistics** | Mandatory | - Number of Pages: `12`<br>- Number of Words: `~6,200`<br>- Number of Figures: `3`<br>- Number of Tables: `3` |
-| 6.7 | **Dual Submission Confirmation** | Mandatory | Confirm: `[AUTHOR ACTION REQUIRED: confirm manuscript is not under consideration elsewhere]`. |
+| 6.7 | **Dual Submission Confirmation** | Mandatory | Select / Check: **Yes** (Affirming the manuscript is original and not under consideration elsewhere). |
 
 ---
 
