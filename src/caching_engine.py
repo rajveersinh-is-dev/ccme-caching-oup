@@ -16,16 +16,24 @@ All metrics are derived directly from first-principles execution.
 """
 
 from __future__ import annotations
-import math
-import random
+
 from collections import OrderedDict, defaultdict
-from typing import Dict, List, Optional, Set, Tuple, Union
+from typing import Dict, List, Optional, Set, Tuple
+import math
+
+import random
 
 
 class CacheBase:
     """Base abstract interface for online and offline caching algorithms."""
 
     def __init__(self, capacity: int) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+        
+        """
         if capacity < 1:
             raise ValueError(f"Cache capacity must be >= 1, got {capacity}")
         self.capacity: int = capacity
@@ -35,6 +43,9 @@ class CacheBase:
         self.total_requests: int = 0
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         self.cache.clear()
         self.faults = 0
         self.hits = 0
@@ -42,12 +53,24 @@ class CacheBase:
 
     @property
     def hit_rate(self) -> float:
+        """Hit rate.
+        
+        Returns:
+            float: Result of type float
+        
+        """
         if self.total_requests == 0:
             return 0.0
         return self.hits / self.total_requests
 
     @property
     def fault_rate(self) -> float:
+        """Fault rate.
+        
+        Returns:
+            float: Result of type float
+        
+        """
         if self.total_requests == 0:
             return 0.0
         return self.faults / self.total_requests
@@ -60,6 +83,15 @@ class BeladyMinCache(CacheBase):
     """
 
     def run(self, sequence: List[int]) -> int:
+        """Worker function for parallel processing.
+        
+        Args:
+            sequence (list):
+        
+        Returns:
+            The computed result
+        
+        """
         self.reset()
         T = len(sequence)
         # Precompute next occurrences for each page: page -> list of arrival indices
@@ -112,14 +144,32 @@ class LRUCache(CacheBase):
     """Least Recently Used (LRU) Online Caching."""
 
     def __init__(self, capacity: int) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+        
+        """
         super().__init__(capacity)
         self._order: OrderedDict[int, None] = OrderedDict()
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self._order.clear()
 
     def request(self, page: int) -> bool:
+        """Request.
+        
+        Args:
+            page:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         if page in self._order:
             self._order.move_to_end(page)
@@ -136,6 +186,15 @@ class LRUCache(CacheBase):
         return False
 
     def run(self, sequence: List[int]) -> int:
+        """Worker function for parallel processing.
+        
+        Args:
+            sequence:
+        
+        Returns:
+            The computed result
+        
+        """
         self.reset()
         for page in sequence:
             self.request(page)
@@ -146,14 +205,32 @@ class FIFOCache(CacheBase):
     """First-In First-Out (FIFO) Online Caching."""
 
     def __init__(self, capacity: int) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+        
+        """
         super().__init__(capacity)
         self._queue: List[int] = []
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self._queue.clear()
 
     def request(self, page: int) -> bool:
+        """Request.
+        
+        Args:
+            page:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         if page in self.cache:
             self.hits += 1
@@ -169,6 +246,15 @@ class FIFOCache(CacheBase):
         return False
 
     def run(self, sequence: List[int]) -> int:
+        """Worker function for parallel processing.
+        
+        Args:
+            sequence:
+        
+        Returns:
+            The computed result
+        
+        """
         self.reset()
         for page in sequence:
             self.request(page)
@@ -179,16 +265,35 @@ class LFUCache(CacheBase):
     """Least Frequently Used (LFU) Online Caching with LRU tie-breaking."""
 
     def __init__(self, capacity: int) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+        
+        """
         super().__init__(capacity)
         self.frequencies: Dict[int, int] = defaultdict(int)
         self.last_used: Dict[int, int] = {}
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self.frequencies.clear()
         self.last_used.clear()
 
     def request(self, page: int, step: int) -> bool:
+        """Request.
+        
+        Args:
+            page:
+            step:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         self.frequencies[page] += 1
         self.last_used[page] = step
@@ -210,6 +315,15 @@ class LFUCache(CacheBase):
         return False
 
     def run(self, sequence: List[int]) -> int:
+        """Worker function for parallel processing.
+        
+        Args:
+            sequence:
+        
+        Returns:
+            The computed result
+        
+        """
         self.reset()
         for step, page in enumerate(sequence):
             self.request(page, step)
@@ -220,15 +334,34 @@ class MarkerCache(CacheBase):
     """Randomized Marking Algorithm (Fiat et al. 1991). Achieves 2 H_k competitiveness."""
 
     def __init__(self, capacity: int, seed: Optional[int] = None) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+            seed:
+        
+        """
         super().__init__(capacity)
         self.marked: Set[int] = set()
         self.rng = random.Random(seed)
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self.marked.clear()
 
     def request(self, page: int) -> bool:
+        """Request.
+        
+        Args:
+            page:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         if page in self.cache:
             self.hits += 1
@@ -252,6 +385,15 @@ class MarkerCache(CacheBase):
         return False
 
     def run(self, sequence: List[int]) -> int:
+        """Worker function for parallel processing.
+        
+        Args:
+            sequence:
+        
+        Returns:
+            The computed result
+        
+        """
         self.reset()
         for page in sequence:
             self.request(page)
@@ -266,9 +408,25 @@ class BlindOracleCache(CacheBase):
     """
 
     def __init__(self, capacity: int) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+        
+        """
         super().__init__(capacity)
 
     def request(self, page: int, predicted_arrivals: Dict[int, float]) -> bool:
+        """Request.
+        
+        Args:
+            page:
+            predicted_arrivals:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         if page in self.cache:
             self.hits += 1
@@ -294,6 +452,14 @@ class RobustLykourisCache(CacheBase):
     """
 
     def __init__(self, capacity: int, trust_prob: float = 0.5, seed: Optional[int] = None) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+            trust_prob (float):
+            seed:
+        
+        """
         super().__init__(capacity)
         self.trust_prob: float = trust_prob
         self.marked: Set[int] = set()
@@ -301,11 +467,25 @@ class RobustLykourisCache(CacheBase):
         self.rng = random.Random(seed)
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self.marked.clear()
         self.last_used.clear()
 
     def request(self, page: int, step: int, predicted_arrivals: Dict[int, float]) -> bool:
+        """Request.
+        
+        Args:
+            page:
+            step:
+            predicted_arrivals:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         self.last_used[page] = step
 
@@ -360,6 +540,17 @@ class CDEBCache(CacheBase):
         confidence_threshold: float = 0.75,
         max_marked_evictions_per_phase: int = 1,
     ) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+            num_experts:
+            learning_rate (float):
+            alpha_mixing (float):
+            confidence_threshold (float):
+            max_marked_evictions_per_phase (int):
+        
+        """
         super().__init__(capacity)
         self.num_experts: int = num_experts
         self.lr: float = learning_rate
@@ -373,6 +564,9 @@ class CDEBCache(CacheBase):
         self.last_used: Dict[int, int] = {}
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self.weights = [1.0 / self.num_experts] * self.num_experts
         self.marked.clear()
@@ -436,6 +630,19 @@ class CDEBCache(CacheBase):
         expert_confidences: List[float],
         expert_losses: Optional[List[float]] = None,
     ) -> bool:
+        """Request.
+        
+        Args:
+            page:
+            step:
+            expert_predictions:
+            expert_confidences:
+            expert_losses:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         self.last_used[page] = step
 
@@ -510,6 +717,19 @@ class RandCCMECache(CacheBase):
         temperature: float = 1.0,
         seed: Optional[int] = None,
     ) -> None:
+        """Init.
+        
+        Args:
+            capacity:
+            num_experts:
+            learning_rate (float):
+            alpha_mixing (float):
+            confidence_threshold (float):
+            max_marked_evictions_per_phase (int):
+            temperature (float):
+            seed:
+        
+        """
         super().__init__(capacity)
         self.num_experts: int = num_experts
         self.lr: float = learning_rate
@@ -524,6 +744,9 @@ class RandCCMECache(CacheBase):
         self.rng = random.Random(seed)
 
     def reset(self) -> None:
+        """Reset.
+        
+        """
         super().reset()
         self.weights = [1.0 / self.num_experts] * self.num_experts
         self.marked.clear()
@@ -531,6 +754,12 @@ class RandCCMECache(CacheBase):
         self.last_used.clear()
 
     def update_expert_weights(self, losses: List[float]) -> None:
+        """Update expert weights.
+        
+        Args:
+            losses:
+        
+        """
         M = self.num_experts
         raw_weights = [
             w * math.exp(-self.lr * max(0.0, min(10.0, loss)))
@@ -554,6 +783,18 @@ class RandCCMECache(CacheBase):
         expert_predictions: List[Dict[int, float]],
         expert_confidences: List[float],
     ) -> float:
+        """Compute composite arrival score using optimized algorithms.
+        
+        Args:
+            page:
+            step:
+            expert_predictions:
+            expert_confidences:
+        
+        Returns:
+            The computed result
+        
+        """
         score = 0.0
         age = step - self.last_used.get(page, 0)
         lru_proxy = step + age
@@ -573,6 +814,19 @@ class RandCCMECache(CacheBase):
         expert_confidences: List[float],
         expert_losses: Optional[List[float]] = None,
     ) -> bool:
+        """Request.
+        
+        Args:
+            page:
+            step:
+            expert_predictions:
+            expert_confidences:
+            expert_losses:
+        
+        Returns:
+            bool: Result of type bool
+        
+        """
         self.total_requests += 1
         self.last_used[page] = step
 
@@ -635,6 +889,7 @@ class RandCCMECache(CacheBase):
 # =====================================================================
 # Benchmark Trace and Predictor Utilities
 # =====================================================================
+
 
 def precompute_ground_truth_arrivals(sequence: List[int]) -> List[Dict[int, int]]:
     """

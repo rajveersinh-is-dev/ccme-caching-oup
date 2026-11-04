@@ -41,7 +41,6 @@ from src.caching_engine import (
     generate_adversarial_trace,
 )
 
-
 def run_experiment_1_noise_tradeoff(output_dir: str) -> Dict[str, Any]:
     """
     Experiment 1: Competitive Ratio vs Prediction Error under Calibrated Confidence.
@@ -128,11 +127,11 @@ def run_experiment_1_noise_tradeoff(output_dir: str) -> Dict[str, Any]:
     plt.plot(x, [f / opt for f in results["cdeb"]], "o-", label="CDEB (Proposed)", color="#0f766e", linewidth=2.5)
     plt.plot(x, [f / opt for f in results["rand_ccme"]], "s--", label="RandCCME (Proposed)", color="#0284c7", linewidth=2.0)
     plt.plot(x, [f / opt for f in results["blind_oracle"]], "^:", label="BlindOracle", color="#dc2626", linewidth=1.5)
-    plt.plot(x, [f / opt for f in results["robust_lykouris"]], "d-.", label="Robust Lykouris (2021)", color="#d97706", linewidth=1.5)
-    plt.axhline(lru_faults / opt, color="#64748b", linestyle="--", label=f"LRU Baseline ({lru_faults/opt:.2f})")
+    plt.plot(x, [f / opt for f in results["robust_lykouris"]], "d-", label="Robust Lykouris (2021)", color="#d97706", linewidth=1.5)
+    plt.axhline(lru_faults / opt, color="#64748b", linestyle="--", label=f"LRU Baseline ({lru_faults/opt:.2f}) ")
     plt.axhline(1.0, color="#15803d", linestyle=":", label="Offline OPT (1.00)")
 
-    plt.xlabel(r"Prediction Error / Noise Scale ($\sigma$)", fontsize=11)
+    plt.xlabel(r"Prediction Error / Noise Scale ($\\sigma$)", fontsize=11)
     plt.ylabel("Competitive Ratio (Faults / OPT)", fontsize=11)
     plt.title("Competitive Ratio vs. Prediction Noise in Multi-Scale Caching", fontsize=12, fontweight="bold")
     plt.grid(True, linestyle="--", alpha=0.6)
@@ -144,7 +143,6 @@ def run_experiment_1_noise_tradeoff(output_dir: str) -> Dict[str, Any]:
     print(f"Saved Figure 1 to {fig1_path}")
 
     return results
-
 
 def run_experiment_2_nonstationary_switching(output_dir: str) -> Dict[str, Any]:
     """
@@ -243,7 +241,7 @@ def run_experiment_2_nonstationary_switching(output_dir: str) -> Dict[str, Any]:
     }
 
     # Plot Experiment 2
-    categories = ["Bélády OPT", "Dynamic CDEB\n(Proposed)", "Static P0 Only", "Static P1 Only", "LRU Baseline"]
+    categories = ["Bélády OPT", "Dynamic CDEB\\n(Proposed)", "Static P0 Only", "Static P1 Only", "LRU Baseline"]
     fault_values = [opt, cdeb_dynamic.faults, cdeb_static_p0.faults, cdeb_static_p1.faults, lru_faults]
     colors = ["#15803d", "#0f766e", "#f59e0b", "#f97316", "#64748b"]
 
@@ -264,7 +262,6 @@ def run_experiment_2_nonstationary_switching(output_dir: str) -> Dict[str, Any]:
     print(f"Saved Figure 2 to {fig2_path}")
 
     return results
-
 
 def run_experiment_3_confidence_calibration(output_dir: str) -> Dict[str, Any]:
     """
@@ -312,7 +309,6 @@ def run_experiment_3_confidence_calibration(output_dir: str) -> Dict[str, Any]:
         "cdeb": cdeb_faults,
         "blind": blind_faults,
     }
-
 
 def run_experiment_4_hardware_latency(output_dir: str) -> Dict[str, Any]:
     """
@@ -390,7 +386,7 @@ def run_experiment_4_hardware_latency(output_dir: str) -> Dict[str, Any]:
         label="CDEB Measured Latency",
     )
     plt.xlabel("Cache Capacity ($k$)", fontsize=11)
-    plt.ylabel(r"Servicing Latency per Request ($\mu s$)", fontsize=11)
+    plt.ylabel(r"Servicing Latency per Request ($\\mu s$)", fontsize=11)
     plt.title("Hardware Servicing Latency Scaling Across Cache Capacities", fontsize=12, fontweight="bold")
     plt.grid(True, linestyle="--", alpha=0.6)
     plt.legend(frameon=True, fontsize=10)
@@ -401,7 +397,6 @@ def run_experiment_4_hardware_latency(output_dir: str) -> Dict[str, Any]:
     print(f"Saved Figure 3 to {fig3_path}")
 
     return timed_results
-
 
 def main() -> None:
     workspace_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
